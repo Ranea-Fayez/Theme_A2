@@ -1,0 +1,29 @@
+
+{% if section.settings.headeing != blank %}
+    <h1>{{ section.settings.headeing }}</h1>
+{% endif %}
+
+
+
+
+{% schema %}
+    {
+        "name": "Header",
+        "settings": [
+            {
+                "type": "header",
+                "content": "Header Section"
+            },
+            {
+                "type": "text",
+                "id": "headeing",
+                "label": "Edit Header Text"
+            }
+        ],
+        "presets": [
+            {
+                "name": "Header"
+            }
+        ]
+    }
+{% endschema %}

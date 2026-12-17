@@ -1,0 +1,11 @@
+{
+    "name": "Header",
+    "type": "header",
+    "sections": {
+        "main" : {
+            "type": "header",
+            "settings": {}
+        }
+    },
+    "order": ["main"]
+}
